@@ -29,10 +29,7 @@ export default function AboutMe() {
   };
 
   return (
-    <div
-      className="relative z-10 min-h-[45vh]"
-      style={{ backgroundColor: "#5da5d5" }}
-    >
+    <div className="relative">
       <div className="flex items-center justify-center px-6">
         <div className="max-w-5xl mx-auto">
           <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
