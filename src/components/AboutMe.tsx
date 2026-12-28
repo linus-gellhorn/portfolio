@@ -74,12 +74,11 @@ export default function AboutMe() {
                 Hello, I'm Linus 👋
               </h1>
               <p className="text-lg md:text-xl leading-relaxed mb-4">
-                I'm a software developer and have been coding for the last 4
-                years.
+                I'm a software engineer at Deliveroo, with nearly 5 years of
+                professional experience.
               </p>
               <p className="text-lg md:text-xl leading-relaxed">
-                My professional experience is in startups, mostly working on B2B
-                SaaS.
+                Before that I worked at startups, mostly building B2B SaaS.
               </p>
             </div>
           </div>
